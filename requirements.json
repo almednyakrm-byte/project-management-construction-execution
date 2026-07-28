@@ -1,0 +1,42 @@
+{
+  "project_name": "نظام إدارة مشاريع بناء والتنفيذ",
+  "project_type": "project_management",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "مشاريع",
+    "مواد",
+    "موظفين"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_مشاريع",
+    "list_مواد",
+    "list_موظفين",
+    "project_details",
+    "material_details",
+    "employee_details"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "list_مشاريع",
+      "list_مواد",
+      "list_موظفين"
+    ],
+    "admin": [
+      "index",
+      "list_مشاريع",
+      "list_مواد",
+      "list_موظفين",
+      "project_details",
+      "material_details",
+      "employee_details"
+    ]
+  }
+}
